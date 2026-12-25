@@ -5,11 +5,18 @@
     <link>https://api-docs.deepseek.com/zh-cn/updates/</link>
     <description>订阅源 F</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 05:10:37 GMT</lastBuildDate>
-    <pubDate>Mon, 14 Dec 2026 01:00:00 GMT</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:03:20 GMT</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 01:00:00 GMT</pubDate>
     <generator>rss 1.0.0</generator>
     <ttl>60</ttl>
     <atom:link href="https://cdn.jsdelivr.net/gh/GoodGoodStudyDayDayUp12/manhuagui-rss@main/feed-f.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Search API 支持图片搜索</title>
+      <link>https://api-docs.deepseek.com/zh-cn/updates/#%E6%97%B6%E9%97%B4-2026-12-25</link>
+      <guid isPermaLink="true">https://api-docs.deepseek.com/zh-cn/updates/#%E6%97%B6%E9%97%B4-2026-12-25</guid>
+      <description><![CDATA[<p><strong>Search API 支持图片搜索</strong></p><p>2026-12-25</p><hr/><h3>Search API 支持图片搜索</h3><p>Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供支持：支持以文搜图与以图搜图，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索。结果包含图片与文字，计费标准与文本搜索一致。使用方式见<a href="https://api-docs.deepseek.com/zh-cn/guides/search/#image-search">网页搜索指南</a>。</p><hr/><hr/><p><a href="https://api-docs.deepseek.com/zh-cn/updates/#%E6%97%B6%E9%97%B4-2026-12-25">https://api-docs.deepseek.com/zh-cn/updates/#%E6%97%B6%E9%97%B4-2026-12-25</a></p>]]></description>
+      <pubDate>Fri, 25 Dec 2026 01:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>DeepSeek-V4.1-Flash-1214 更新</title>
       <link>https://api-docs.deepseek.com/zh-cn/updates/#%E6%97%B6%E9%97%B4-2026-12-14</link>
